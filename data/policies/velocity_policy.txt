@@ -1,0 +1,14 @@
+Transaction Velocity Policy (Excerpt)
+
+[signal: unusual_frequency]
+Multiple transactions from the same account within a short time window can indicate account takeover, mule activity, or automated fraud tooling.
+
+We monitor unusual transaction velocity to detect:
+- unusual_frequency: multiple transactions from the same account within a short time window (e.g., 60 minutes).
+
+When velocity is high and risk indicators are present (e.g., high_amount or high_risk_country), we raise the risk level and require manual or enhanced automated review.
+
+Implementation notes:
+- For velocity rules, we evaluate event timestamps and compare counts to configured thresholds.
+- We prioritize cases with additional supporting evidence such as night_time activity.
+

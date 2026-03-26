@@ -1,0 +1,9 @@
+# Ground truth expected decision categories for sample transactions.
+# Format: tx_id -> Category
+
+tx_001 -> Low Risk
+tx_002 -> Medium Risk
+tx_003 -> High Risk
+tx_004 -> High Risk
+tx_005 -> Medium Risk
+

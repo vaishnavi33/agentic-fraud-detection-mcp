@@ -1,0 +1,13 @@
+Geography Risk Policy (Excerpt)
+
+[signal: high_risk_country]
+Transactions from high-risk countries require enhanced due diligence and additional verification.
+
+Transactions from high-risk countries require enhanced due diligence. For example:
+
+- high_risk_country: Transactions where the customer or transaction country matches a list of sanctioned or historically high-fraud geographies should be reviewed.
+
+We maintain a risk list that can include countries such as RU, IR, and KP.
+
+When a transaction is also `high_amount` or exhibits velocity anomalies, we apply a higher-risk classification and require additional verification.
+

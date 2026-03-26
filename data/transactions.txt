@@ -1,0 +1,59 @@
+# Sample structured transactions.
+# Format: key: value (or key=value). Transactions separated by blank lines.
+# Timestamps are ISO-8601 (trailing 'Z' accepted).
+
+transaction_id: tx_001
+account_id: acct_1
+device_id: dev_1
+amount: 1200.00
+currency: USD
+country: US
+merchant_category: groceries
+merchant_id: m_101
+description: card present grocery purchase
+timestamp: 2026-03-26T01:10:00Z
+
+transaction_id: tx_002
+account_id: acct_1
+device_id: dev_1
+amount: 8500.00
+currency: USD
+country: RU
+merchant_category: electronics
+merchant_id: m_202
+description: online electronics order from high risk country
+timestamp: 2026-03-26T01:25:00Z
+
+transaction_id: tx_003
+account_id: acct_1
+device_id: dev_1
+amount: 25000.00
+currency: USD
+country: RU
+merchant_category: electronics
+merchant_id: m_202
+description: card not present electronics purchase at night
+timestamp: 2026-03-26T01:40:00Z
+
+transaction_id: tx_004
+account_id: acct_1
+device_id: dev_1
+amount: 27000.00
+currency: USD
+country: RU
+merchant_category: electronics
+merchant_id: m_202
+description: rapid consecutive high value transactions at night
+timestamp: 2026-03-26T02:15:00Z
+
+transaction_id: tx_005
+account_id: acct_2
+device_id: dev_5
+amount: 11000.00
+currency: USD
+country: US
+merchant_category: groceries
+merchant_id: m_303
+description: high amount but normal context
+timestamp: 2026-03-26T15:05:00Z
+

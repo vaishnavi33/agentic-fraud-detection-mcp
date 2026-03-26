@@ -1,0 +1,16 @@
+# Semi-structured fraud risk rules.
+#
+# Format:
+#   rule_name key=value key=value ... weight=<float>
+#
+# Supported rules:
+#   - high_amount amount_gte=<number>
+#   - high_risk_country countries=<comma-separated list>
+#   - unusual_frequency account_window_minutes=<int> count_gte=<int> identifier=account_id|device_id
+#   - night_time hour_gte=<int> hour_lte=<int>  (supports wrap-around ranges)
+
+high_amount amount_gte=10000 weight=0.4 description="Transaction exceeds threshold"
+high_risk_country countries=RU,IR,KP weight=0.3 description="Transaction country is high-risk"
+unusual_frequency account_window_minutes=60 count_gte=3 identifier=account_id weight=0.2 description="Unusual transaction frequency within time window"
+night_time hour_gte=0 hour_lte=5 weight=0.1 description="Transaction occurs during unusual hours"
+

@@ -1,0 +1,19 @@
+E-Commerce Fraud Policy (Excerpt)
+
+[signal: high_amount]
+Transactions involving unusually large amounts compared to typical spend may indicate account takeover or mule behavior.
+
+[signal: night_time]
+Transactions occurring during late-night hours increase the probability of automated fraud and should be reviewed.
+
+Our fraud controls treat transactions differently based on risk signals. In particular:
+
+- high_amount: Transactions involving unusually large amounts compared to typical spend may indicate account takeover or mule behavior.
+- night_time: Transactions occurring during late-night hours increase the probability of automated fraud and should be reviewed.
+
+Additionally, when merchants exhibit fraud patterns, we expect additional scrutiny for card-not-present activity.
+
+Guidance:
+- Review transactions flagged as `high_amount` or `night_time`.
+- Corroborate with transaction metadata and internal policy for high-risk geographies.
+
